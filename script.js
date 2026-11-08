@@ -1,3 +1,23 @@
+/* Frontman · AI 转化前台（由 Caro AI 驱动）
+ * 本文件由旧规则版 iris-bot.js 替换而来，负责加载标准转化引擎 widget：
+ *   1) 主动触发器：停留/退出意图/回头客 → teaser 卡主动开口
+ *   2) 资格追问循环：凑齐 产品+数量+目的地 → READY
+ *   3) WhatsApp 收口 + 站内表单双通道锁客
+ * 知识库与数据归属：client=wigexporter（与站内 wa.me 号一致）
+ */
+(function () {
+  if (window.__frontmanLoaded) return;
+  window.__frontmanLoaded = true;
+  var s = document.createElement("script");
+  s.src = "https://embeddable-agent.vercel.app/widget.js";
+  s.async = true;
+  s.setAttribute("data-client", "wigexporter");
+  s.setAttribute("data-wa", "8613516946001");
+  s.setAttribute("data-delay", "25000");
+  document.head.appendChild(s);
+})();
+
+
 const path=location.pathname.split('/').pop()||'index.html';
 const _pathSegs=location.pathname.split('/').filter(Boolean);
 const LOCALES=['es','de','fr'];
