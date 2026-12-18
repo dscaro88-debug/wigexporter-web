@@ -1,0 +1,541 @@
+{
+ "_meta": {
+  "purpose": "High-frequency residual strings from generated product pages (template chrome + product data labels). Applied post-build by apply-i18n-overlay.py, after every generator.",
+  "updated": "2026-12-18"
+ },
+ "Return to approved specification": {
+  "de": "Zurück zur freigegebenen Spezifikation",
+  "es": "Volver a la especificación aprobada",
+  "fr": "Retour à la spécification approuvée"
+ },
+ "Return to the approved specification": {
+  "de": "Zurück zur freigegebenen Spezifikation",
+  "es": "Volver a la especificación aprobada",
+  "fr": "Retour à la spécification approuvée"
+ },
+ "Colour Matching": {
+  "de": "Farbabgleich",
+  "es": "Igualación de color",
+  "fr": "Correspondance des couleurs"
+ },
+ "What is confirmed before you order.": {
+  "de": "Was vor Ihrer Bestellung bestätigt wird.",
+  "es": "Qué se confirma antes de hacer el pedido.",
+  "fr": "Ce qui est confirmé avant votre commande."
+ },
+ "We publish facts per reference and confirm commercial terms against your specification. Typical ranges and examples are in our": {
+  "de": "Wir veröffentlichen Fakten pro Referenz und bestätigen kommerzielle Bedingungen anhand Ihrer Spezifikation. Typische Bereiche und Beispiele finden Sie in unserer",
+  "es": "Publicamos datos por referencia y confirmamos las condiciones comerciales según su especificación. Los rangos y ejemplos habituales están en nuestras",
+  "fr": "Nous publions les faits par référence et confirmons les conditions commerciales selon votre spécification. Les fourchettes et exemples typiques figurent dans notre"
+ },
+ "MOQ — confirmed per product, construction and market": {
+  "de": "MOQ — bestätigt pro Produkt, Konstruktion und Markt",
+  "es": "MOQ — confirmado por producto, construcción y mercado",
+  "fr": "MOQ — confirmé par produit, construction et marché"
+ },
+ "Lead time — sampling and production windows confirmed in writing": {
+  "de": "Lieferzeit — Muster- und Produktionsfenster schriftlich bestätigt",
+  "es": "Plazo — ventanas de muestreo y producción confirmadas por escrito",
+  "fr": "Délai — fenêtres d'échantillonnage et de production confirmées par écrit"
+ },
+ "Length direction": {
+  "de": "Längenrichtung",
+  "es": "Dirección de longitud",
+  "fr": "Direction de longueur"
+ },
+ "Synthetic hair": {
+  "de": "Synthetikhaar",
+  "es": "Cabello sintético",
+  "fr": "Cheveux synthétiques"
+ },
+ "Display colour directions": {
+  "de": "Anzeigefarbrichtungen",
+  "es": "Direcciones de color mostradas",
+  "fr": "Teintes affichées"
+ },
+ "Reference images": {
+  "de": "Referenzbilder",
+  "es": "Imágenes de referencia",
+  "fr": "Images de référence"
+ },
+ "As photographed reference": {
+  "de": "Wie auf der Referenz abgebildet",
+  "es": "Como en la referencia fotografiada",
+  "fr": "Tel que sur la référence photographiée"
+ },
+ "Style direction": {
+  "de": "Stilrichtung",
+  "es": "Dirección de estilo",
+  "fr": "Direction de style"
+ },
+ "Colour direction": {
+  "de": "Farbrichtung",
+  "es": "Dirección de color",
+  "fr": "Direction de couleur"
+ },
+ "DS HAIR · Synthetic Wigs & Hairpieces": {
+  "de": "DS HAIR · Synthetikperücken & Haarteile",
+  "es": "DS HAIR · Pelucas y piezas sintéticas",
+  "fr": "DS HAIR · Perruques et pièces synthétiques"
+ },
+ "Human hair topper": {
+  "de": "Echthaar-Topper",
+  "es": "Topper de cabello humano",
+  "fr": "Topper en cheveux humains"
+ },
+ "Include your target market, preferred construction, length, weight, colour direction and estimated quantity so the sourcing team can respond with the right next step.": {
+  "de": "Nennen Sie Zielmarkt, bevorzugte Konstruktion, Länge, Gewicht, Farbrichtung und geschätzte Menge, damit das Sourcing-Team mit dem richtigen nächsten Schritt antworten kann.",
+  "es": "Indique su mercado objetivo, la construcción preferida, longitud, peso, dirección de color y cantidad estimada para que el equipo de compras responda con el siguiente paso adecuado.",
+  "fr": "Indiquez votre marché ciblé, la construction souhaitée, la longueur, le poids, la direction de couleur et la quantité estimée afin que l'équipe d'approvisionnement réponde par la bonne étape suivante."
+ },
+ "Specification status": {
+  "de": "Spezifikationsstatus",
+  "es": "Estado de la especificación",
+  "fr": "Statut de la spécification"
+ },
+ "Reference images only; written specification to be confirmed": {
+  "de": "Nur Referenzbilder; schriftliche Spezifikation noch zu bestätigen",
+  "es": "Solo imágenes de referencia; especificación escrita por confirmar",
+  "fr": "Images de référence uniquement ; spécification écrite à confirmer"
+ },
+ "The photographed reference shows the display length. Confirm the production measurement method and tolerance on the sample.": {
+  "de": "Die fotografierte Referenz zeigt die Anzeigelänge. Bestätigen Sie Messmethode und Toleranz der Produktion am Muster.",
+  "es": "La referencia fotografiada muestra la longitud exhibida. Confirme el método de medición y la tolerancia de producción en la muestra.",
+  "fr": "La référence photographiée montre la longueur affichée. Confirmez la méthode de mesure et la tolérance de production sur l'échantillon."
+ },
+ "Custom shade from physical reference": {
+  "de": "Sonderfarbe nach physischer Referenz",
+  "es": "Tono personalizado según referencia física",
+  "fr": "Teinte sur mesure d'après référence physique"
+ },
+ "Synthetic fibre colours are matched from the physical references shown in the gallery. The 31-shade human-hair Colour Chart 2 is NOT applied to synthetic wig lines.": {
+  "de": "Synthetikfaserfarben werden anhand der in der Galerie gezeigten physischen Referenzen abgeglichen. Die 31 Farbtöne der Echthaar-Colour Chart 2 gelten NICHT für Synthetikperücken-Linien.",
+  "es": "Los colores de fibra sintética se igualan con las referencias físicas mostradas en la galería. La Colour Chart 2 de cabello humano de 31 tonos NO se aplica a las líneas de pelucas sintéticas.",
+  "fr": "Les couleurs de fibre synthétique sont appariées à partir des références physiques présentées dans la galerie. La Colour Chart 2 cheveux humains de 31 teintes ne s'applique PAS aux lignes de perruques synthétiques."
+ },
+ "Confirm fibre type and heat-tolerant temperature before any styling or colouring guidance.": {
+  "de": "Fasertyp und hitzetolerante Temperatur bestätigen, bevor Styling- oder Färbeanleitungen gegeben werden.",
+  "es": "Confirme el tipo de fibra y la temperatura tolerante al calor antes de cualquier indicación de peinado o coloración.",
+  "fr": "Confirmez le type de fibre et la température tolérante à la chaleur avant toute indication de coiffage ou de coloration."
+ },
+ "Colour match": {
+  "de": "Farbabgleich",
+  "es": "Igualación de color",
+  "fr": "Correspondance couleur"
+ },
+ "Compare display shades to a physical reference; synthetic shades are matched separately from the human-hair Colour Chart 2.": {
+  "de": "Anzeigefarbtöne mit einer physischen Referenz vergleichen; Synthetiktöne werden getrennt von der Echthaar-Colour Chart 2 abgeglichen.",
+  "es": "Compare los tonos exhibidos con una referencia física; los tonos sintéticos se igualan por separado de la Colour Chart 2 de cabello humano.",
+  "fr": "Comparez les teintes affichées à une référence physique ; les teintes synthétiques sont appariées séparément de la Colour Chart 2 cheveux humains."
+ },
+ "Confirm retail or bulk packaging and private-label requirements.": {
+  "de": "Einzelhandels- oder Großhandelsverpackung und Private-Label-Anforderungen bestätigen.",
+  "es": "Confirme los requisitos de embalaje minorista o al por mayor y de marca blanca.",
+  "fr": "Confirmez les exigences d'emballage détail ou gros et de marque blanche."
+ },
+ "Exact fibre specification (e.g. high-temperature fibre grade)": {
+  "de": "Genaue Faserspezifikation (z. B. Hochtemperatur-Faserqualität)",
+  "es": "Especificación exacta de la fibra (p. ej. calidad de fibra de alta temperatura)",
+  "fr": "Spécification exacte de la fibre (par ex. qualité de fibre haute température)"
+ },
+ "Length, density and weight per size": {
+  "de": "Länge, Dichte und Gewicht pro Größe",
+  "es": "Longitud, densidad y peso por tamaño",
+  "fr": "Longueur, densité et poids par taille"
+ },
+ "MOQ, price and lead time": {
+  "de": "MOQ, Preis und Lieferzeit",
+  "es": "MOQ, precio y plazo",
+  "fr": "MOQ, prix et délai"
+ },
+ "Colour direction reviewed from physical references.": {
+  "de": "Farbrichtung anhand physischer Referenzen geprüft.",
+  "es": "Dirección de color revisada a partir de referencias físicas.",
+  "fr": "Direction de couleur vérifiée à partir de références physiques."
+ },
+ "Length, density and cap base adjusted to the agreed specification.": {
+  "de": "Länge, Dichte und Cap-Basis an die vereinbarte Spezifikation angepasst.",
+  "es": "Longitud, densidad y base del cap ajustadas a la especificación acordada.",
+  "fr": "Longueur, densité et base de bonnet ajustées à la spécification convenue."
+ },
+ "DS HAIR reference": {
+  "de": "DS HAIR-Referenz",
+  "es": "Referencia DS HAIR",
+  "fr": "Référence DS HAIR"
+ },
+ "Human Hair Toppers": {
+  "de": "Echthaar-Topper",
+  "es": "Toppers de cabello humano",
+  "fr": "Toppers en cheveux humains"
+ },
+ "Hair quality & density": {
+  "de": "Haarqualität & Dichte",
+  "es": "Calidad y densidad del cabello",
+  "fr": "Qualité et densité du cheveu"
+ },
+ "Colour & length": {
+  "de": "Farbe & Länge",
+  "es": "Color y longitud",
+  "fr": "Couleur et longueur"
+ },
+ "Custom MOQ and scheduled reorder arrangements": {
+  "de": "Individuelle MOQ und geplante Nachbestellungen",
+  "es": "MOQ personalizado y acuerdos de reposición programada",
+  "fr": "MOQ personnalisé et réapprovisionnements planifiés"
+ },
+ "Match the selected colour and length to a physical reference before production.": {
+  "de": "Die gewählte Farbe und Länge vor der Produktion mit einer physischen Referenz abgleichen.",
+  "es": "Iguale el color y la longitud seleccionados con una referencia física antes de la producción.",
+  "fr": "Faites correspondre la couleur et la longueur choisies à une référence physique avant la production."
+ },
+ "Final colour range, length range and texture options": {
+  "de": "Endgültige Farbpalette, Längenbereich und Texturoptionen",
+  "es": "Gama de color, rango de longitud y opciones de textura finales",
+  "fr": "Gamme de couleurs, gamme de longueurs et options de texture finales"
+ },
+ "MOQ, price, unit weight and lead time for the requested specification": {
+  "de": "MOQ, Preis, Stückgewicht und Lieferzeit für die angeforderte Spezifikation",
+  "es": "MOQ, precio, peso unitario y plazo para la especificación solicitada",
+  "fr": "MOQ, prix, poids unitaire et délai pour la spécification demandée"
+ },
+ "Colour, length and density programme": {
+  "de": "Farb-, Längen- und Dichte-Programm",
+  "es": "Programa de color, longitud y densidad",
+  "fr": "Programme couleur, longueur et densité"
+ },
+ "Screen colour is for initial selection only. Final shade approval should use a physical colour ring or confirmed sample. Where the source chart has no published shade code": {
+  "de": "Bildschirmfarben dienen nur der Vorauswahl. Die endgültige Farbfreigabe sollte über einen physischen Farbring oder ein bestätigtes Muster erfolgen. Wo die Quelltabelle keinen veröffentlichten Farbcode hat",
+  "es": "El color en pantalla es solo para la selección inicial. La aprobación final del tono debe usar una carta de color física o una muestra confirmada. Cuando la carta de origen no tiene código de tono publicado",
+  "fr": "La couleur à l'écran sert uniquement à la présélection. L'approbation finale de la teinte doit utiliser un nuancier physique ou un échantillon confirmé. Lorsque la charte source n'a pas de code de teinte publié"
+ },
+ "Hair origin, grade and processing details": {
+  "de": "Herkunft, Qualität und Verarbeitung des Haares",
+  "es": "Detalles de origen, calidad y procesamiento del cabello",
+  "fr": "Détails d'origine, de qualité et de traitement des cheveux"
+ },
+ "Reference length": {
+  "de": "Referenzlänge",
+  "es": "Longitud de referencia",
+  "fr": "Longueur de référence"
+ },
+ "Reference attachment": {
+  "de": "Referenzbefestigung",
+  "es": "Sujeción de referencia",
+  "fr": "Fixation de référence"
+ },
+ "DS HAIR · Human Hair Toppers": {
+  "de": "DS HAIR · Echthaar-Topper",
+  "es": "DS HAIR · Toppers de cabello humano",
+  "fr": "DS HAIR · Toppers en cheveux humains"
+ },
+ "1 approved images": {
+  "de": "1 freigegebenes Bild",
+  "es": "1 imagen aprobada",
+  "fr": "1 image approuvée"
+ },
+ "Reference texture": {
+  "de": "Referenztextur",
+  "es": "Textura de referencia",
+  "fr": "Texture de référence"
+ },
+ "Screen colour treated as final": {
+  "de": "Bildschirmfarbe als endgültig behandelt",
+  "es": "Color en pantalla tratado como final",
+  "fr": "Couleur à l'écran traitée comme définitive"
+ },
+ "All product specifications beyond the approved reference imagery": {
+  "de": "Alle Produktspezifikationen über die freigegebenen Referenzbilder hinaus",
+  "es": "Todas las especificaciones del producto más allá de las imágenes de referencia aprobadas",
+  "fr": "Toutes les spécifications produit au-delà des images de référence approuvées"
+ },
+ "Colour options": {
+  "de": "Farboptionen",
+  "es": "Opciones de color",
+  "fr": "Options de couleur"
+ },
+ "Unit weight": {
+  "de": "Stückgewicht",
+  "es": "Peso unitario",
+  "fr": "Poids unitaire"
+ },
+ "7 approved images": {
+  "de": "7 freigegebene Bilder",
+  "es": "7 imágenes aprobadas",
+  "fr": "7 images approuvées"
+ },
+ "Requested length": {
+  "de": "Gewünschte Länge",
+  "es": "Longitud solicitada",
+  "fr": "Longueur demandée"
+ },
+ "Display colour": {
+  "de": "Anzeigefarbe",
+  "es": "Color mostrado",
+  "fr": "Couleur affichée"
+ },
+ "Heat-friendly synthetic hair reference": {
+  "de": "Referenz für hitzefreundliches Synthetikhaar",
+  "es": "Referencia de cabello sintético apto para calor",
+  "fr": "Référence cheveux synthétiques résistants à la chaleur"
+ },
+ "Human hair wig": {
+  "de": "Echthaarperücke",
+  "es": "Peluca de cabello humano",
+  "fr": "Perruque en cheveux humains"
+ },
+ "Reference photo only": {
+  "de": "Nur Referenzfoto",
+  "es": "Solo foto de referencia",
+  "fr": "Photo de référence uniquement"
+ },
+ "Fibre family and tested care protocol approved": {
+  "de": "Faserfamilie und getestetes Pflegeprotokoll freigegeben",
+  "es": "Familia de fibra y protocolo de cuidado probado aprobados",
+  "fr": "Famille de fibres et protocole de soin testé approuvés"
+ },
+ "Colour approval": {
+  "de": "Farbfreigabe",
+  "es": "Aprobación de color",
+  "fr": "Approbation de la couleur"
+ },
+ "DS HAIR · Lace Wigs": {
+  "de": "DS HAIR · Lace-Perücken",
+  "es": "DS HAIR · Pelucas lace",
+  "fr": "DS HAIR · Perruques lace"
+ },
+ "Colour integration": {
+  "de": "Farbintegration",
+  "es": "Integración de color",
+  "fr": "Intégration de la couleur"
+ },
+ "Physical reference and blend recorded": {
+  "de": "Physische Referenz und Mischung erfasst",
+  "es": "Referencia física y mezcla registradas",
+  "fr": "Référence physique et mélange enregistrés"
+ },
+ "30 pcs/color": {
+  "de": "30 Stück/Farbe",
+  "es": "30 uds./color",
+  "fr": "30 pcs/couleur"
+ },
+ "DS HAIR production fibre composition, heat-test method and maximum styling temperature": {
+  "de": "DS HAIR-Produktionsfaserzusammensetzung, Hitzetestmethode und maximale Stylingtemperatur",
+  "es": "Composición de fibra de producción DS HAIR, método de prueba de calor y temperatura máxima de peinado",
+  "fr": "Composition de la fibre de production DS HAIR, méthode d'essai thermique et température maximale de coiffage"
+ },
+ "Human Hair Extensions": {
+  "de": "Echthaar-Extensions",
+  "es": "Extensiones de cabello humano",
+  "fr": "Extensions en cheveux humains"
+ },
+ "DS HAIR · Human Hair Extensions": {
+  "de": "DS HAIR · Echthaar-Extensions",
+  "es": "DS HAIR · Extensiones de cabello humano",
+  "fr": "DS HAIR · Extensions en cheveux humains"
+ },
+ "MOQ, price, production lead time and packaging dimensions": {
+  "de": "MOQ, Preis, Produktionslieferzeit und Verpackungsmaße",
+  "es": "MOQ, precio, plazo de producción y dimensiones del embalaje",
+  "fr": "MOQ, prix, délai de production et dimensions de l'emballage"
+ },
+ "Length": {
+  "de": "Länge",
+  "es": "Longitud",
+  "fr": "Longueur"
+ },
+ "Hair specification": {
+  "de": "Haarspezifikation",
+  "es": "Especificación del cabello",
+  "fr": "Spécification du cheveu"
+ },
+ "Hair retention": {
+  "de": "Haarhaftung",
+  "es": "Retención del cabello",
+  "fr": "Tenue du cheveu"
+ },
+ "Hair grade, origin, Remy direction and drawing level": {
+  "de": "Haarqualität, Herkunft, Remy-Richtung und Ziehgrad",
+  "es": "Calidad, origen, dirección Remy y nivel de estirado del cabello",
+  "fr": "Qualité, origine, sens Remy et niveau d'étirage du cheveu"
+ },
+ "Colour decision": {
+  "de": "Farbentscheidung",
+  "es": "Decisión de color",
+  "fr": "Décision de couleur"
+ },
+ "Physical colour reference recommended": {
+  "de": "Physische Farbreferenz empfohlen",
+  "es": "Se recomienda referencia de color física",
+  "fr": "Référence couleur physique recommandée"
+ },
+ "100% Indian human hair": {
+  "de": "100 % indisches Echthaar",
+  "es": "100 % cabello humano indio",
+  "fr": "100 % cheveux humains indiens"
+ },
+ "3 approved images": {
+  "de": "3 freigegebene Bilder",
+  "es": "3 imágenes aprobadas",
+  "fr": "3 images approuvées"
+ },
+ "REFERENCE IMAGES & VIDEO APPROVED · WRITTEN SPECIFICATION TO BE CONFIRMED": {
+  "de": "REFERENZBILDER & VIDEO FREIGEGEBEN · SCHRIFTLICHE SPEZIFIKATION NOCH ZU BESTÄTIGEN",
+  "es": "IMÁGENES Y VÍDEO DE REFERENCIA APROBADOS · ESPECIFICACIÓN ESCRITA POR CONFIRMAR",
+  "fr": "IMAGES ET VIDÉO DE RÉFÉRENCE APPROUVÉES · SPÉCIFICATION ÉCRITE À CONFIRMER"
+ },
+ "Human hair lace wig": {
+  "de": "Echthaar-Lace-Perücke",
+  "es": "Peluca lace de cabello humano",
+  "fr": "Perruque lace en cheveux humains"
+ },
+ "100% human hair": {
+  "de": "100 % Echthaar",
+  "es": "100 % cabello humano",
+  "fr": "100 % cheveux humains"
+ },
+ "Claw-clip ponytail reference": {
+  "de": "Referenz für Haar-Clip-Pferdeschwanz",
+  "es": "Referencia de coleta con clip de garra",
+  "fr": "Référence queue-de-cheval à pince"
+ },
+ "Reference use": {
+  "de": "Referenzverwendung",
+  "es": "Uso de referencia",
+  "fr": "Utilisation de référence"
+ },
+ "21 in reference": {
+  "de": "21 in Referenz",
+  "es": "21 in de referencia",
+  "fr": "21 in de référence"
+ },
+ "Claw clip reference": {
+  "de": "Haar-Clip-Referenz",
+  "es": "Referencia de clip de garra",
+  "fr": "Référence pince griffe"
+ },
+ "Production shade range, rooted effects and blend availability": {
+  "de": "Produktionsfarbpalette, Ansatz-Effekte und Mischungsverfügbarkeit",
+  "es": "Gama de tonos de producción, efectos de raíz y disponibilidad de mezclas",
+  "fr": "Gamme de teintes de production, effets racine et disponibilité des mélanges"
+ },
+ "Clip-in crown topper reference": {
+  "de": "Referenz Clip-in-Crown-Topper",
+  "es": "Referencia de topper crown clip-in",
+  "fr": "Référence topper crown clip-in"
+ },
+ "Reference front length": {
+  "de": "Referenzlänge vorn",
+  "es": "Longitud frontal de referencia",
+  "fr": "Longueur avant de référence"
+ },
+ "Reference crown length": {
+  "de": "Referenzlänge Oberkopf",
+  "es": "Longitud de coronilla de referencia",
+  "fr": "Longueur couronne de référence"
+ },
+ "Reference side length": {
+  "de": "Referenzlänge Seiten",
+  "es": "Longitud lateral de referencia",
+  "fr": "Longueur latérale de référence"
+ },
+ "Reference back length": {
+  "de": "Referenzlänge hinten",
+  "es": "Longitud trasera de referencia",
+  "fr": "Longueur arrière de référence"
+ },
+ "Reference weight": {
+  "de": "Referenzgewicht",
+  "es": "Peso de referencia",
+  "fr": "Poids de référence"
+ },
+ "31 shades · Colour Chart 2 · ombre/balayage": {
+  "de": "31 Töne · Colour Chart 2 · Ombré/Balayage",
+  "es": "31 tonos · Colour Chart 2 · ombré/balayage",
+  "fr": "31 teintes · Colour Chart 2 · ombré/balayage"
+ },
+ "6 approved images": {
+  "de": "6 freigegebene Bilder",
+  "es": "6 imágenes aprobadas",
+  "fr": "6 images approuvées"
+ },
+ "Elastic-band reference": {
+  "de": "Gummiband-Referenz",
+  "es": "Referencia con banda elástica",
+  "fr": "Référence avec bande élastique"
+ },
+ "31 shades · Colour Chart 2 · custom ombre/balayage": {
+  "de": "31 Töne · Colour Chart 2 · individuelles Ombré/Balayage",
+  "es": "31 tonos · Colour Chart 2 · ombré/balayage personalizado",
+  "fr": "31 teintes · Colour Chart 2 · ombré/balayage sur mesure"
+ },
+ "5 approved images": {
+  "de": "5 freigegebene Bilder",
+  "es": "5 imágenes aprobadas",
+  "fr": "5 images approuvées"
+ },
+ "Strand weight": {
+  "de": "Strähnengewicht",
+  "es": "Peso por mecha",
+  "fr": "Poids par mèche"
+ },
+ "Length and fall": {
+  "de": "Länge und Fall",
+  "es": "Longitud y caída",
+  "fr": "Longueur et tombé"
+ },
+ "Adjustable gathered-base length": {
+  "de": "Verstellbare Länge der Raffung",
+  "es": "Longitud ajustable de la base fruncida",
+  "fr": "Longueur réglable de la base froncée"
+ },
+ "Can heat-friendly synthetic hair be restyled?": {
+  "de": "Kann hitzefreundliches Synthetikhaar umgestylt werden?",
+  "es": "¿Se puede volver a peinar el cabello sintético apto para calor?",
+  "fr": "Les cheveux synthétiques résistants à la chaleur peuvent-ils être restylés ?"
+ },
+ "Lock specification": {
+  "de": "Lock-Spezifikation",
+  "es": "Especificación del bloque",
+  "fr": "Spécification de mèche"
+ },
+ "Length, texture, Remy direction, virgin grade, colour reference, drawing level.": {
+  "de": "Länge, Textur, Remy-Richtung, Virgin-Qualität, Farbreferenz, Ziehgrad.",
+  "es": "Longitud, textura, dirección Remy, calidad virgen, referencia de color, nivel de estirado.",
+  "fr": "Longueur, texture, sens Remy, qualité vierge, référence couleur, niveau d'étirage."
+ },
+ "Natural-hair integration": {
+  "de": "Integration mit Naturhaar",
+  "es": "Integración con cabello natural",
+  "fr": "Intégration avec les cheveux naturels"
+ },
+ "Natural hair secured under updo": {
+  "de": "Naturhaar unter der Hochsteckfrisur gesichert",
+  "es": "Cabello natural asegurado bajo el recogido",
+  "fr": "Cheveux naturels sécurisés sous la coiffure relevée"
+ },
+ "01 · NATURAL HAIR": {
+  "de": "01 · NATURHAAR",
+  "es": "01 · CABELLO NATURAL",
+  "fr": "01 · CHEVEUX NATURELS"
+ },
+ "Medium hair · length + volume": {
+  "de": "Mittleres Haar · Länge + Volumen",
+  "es": "Cabello medio · longitud + volumen",
+  "fr": "Cheveux moyens · longueur + volume"
+ },
+ "Colour consideration": {
+  "de": "Farbhinweis",
+  "es": "Consideración de color",
+  "fr": "Considération de couleur"
+ },
+ "Custom weight": {
+  "de": "Individuelles Gewicht",
+  "es": "Peso personalizado",
+  "fr": "Poids personnalisé"
+ },
+ "Private-label packaging,Develop labels, backing cards, storage supports, care instructions, barcodes and retail-ready cartons after quantity review.": {
+  "de": "Private-Label-Verpackung: Etiketten, Rückseitenkarten, Aufbewahrungshilfen, Pflegeanleitungen, Barcodes und verkaufsreife Kartons nach Mengenprüfung entwickeln.",
+  "es": "Embalaje de marca blanca: desarrolle etiquetas, tarjetas de soporte, soportes de almacenamiento, instrucciones de cuidado, códigos de barras y cajas listas para la venta tras revisar la cantidad.",
+  "fr": "Emballage de marque blanche : développer étiquettes, cartes de support, supports de rangement, consignes d'entretien, codes-barres et cartons prêts au détail après étude des quantités."
+ }
+}

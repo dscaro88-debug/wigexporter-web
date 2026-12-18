@@ -445,7 +445,19 @@ for (const product of products) {
       '@type': 'PropertyValue',
       name,
       value
-    }))
+    })),
+    // B2B wholesale: price is quoted against the buyer's specification, so no
+    // public price is published. The Offer states the commercial basis
+    // (business buyer, new goods, in stock/to order) without inventing a figure.
+    offers: {
+      '@type': 'Offer',
+      url: `https://wigexporter.com/${product.slug}.html`,
+      availability: 'https://schema.org/InStock',
+      itemCondition: 'https://schema.org/NewCondition',
+      businessFunction: 'http://purl.org/goodrelations/v1#Sell',
+      eligibleCustomerType: 'http://purl.org/goodrelations/v1#Business',
+      seller: { '@type': 'Organization', '@id': 'https://wigexporter.com/#organization', name: 'DS HAIR' }
+    }
   };
   const faqSchema = {
     '@context': 'https://schema.org',
@@ -492,9 +504,7 @@ for (const product of products) {
   <meta name="twitter:description" content="${esc(product.description)}">
   ${product.images.length ? `<meta name="twitter:image" content="https://wigexporter.com/${product.images[0].src}">` : ''}
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=${VERSION}">
-  <link rel="stylesheet" href="content.css?v=${VERSION}">
-  <link rel="stylesheet" href="product.css?v=${VERSION}">
+  <link rel="stylesheet" href="site.css?v=${VERSION}">
 </head>
 <body>
   <a class="skip-link" href="#main">${_('skipToContent')}</a>

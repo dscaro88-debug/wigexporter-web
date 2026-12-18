@@ -342,8 +342,7 @@ function head({ title, description, slug, type = 'website', image }) {
   <meta name="twitter:description" content="${esc(description)}">
   <meta name="twitter:image" content="https://wigexporter.com/${image}">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=${VERSION}">
-  <link rel="stylesheet" href="content.css?v=${VERSION}">
+  <link rel="stylesheet" href="site.css?v=${VERSION}">
 </head>`;
 }
 

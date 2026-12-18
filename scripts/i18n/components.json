@@ -1,0 +1,223 @@
+{
+  "_meta": {
+    "purpose": "Post-build translation overlay for /es /de /fr. Keys are exact English text nodes as emitted by the generators; values are the native rendering. Applied by scripts/apply-i18n-overlay.py after page generation.",
+    "rule": "Only exact, whole-node matches are replaced. Brand tokens (DS HAIR, OEM, B2B, WhatsApp, MOQ where used as a term) are kept as the industry uses them.",
+    "updated": "2026-11-12"
+  },
+
+  "Buyer-defined": {
+    "es": "Definido por el comprador",
+    "de": "Vom Käufer festgelegt",
+    "fr": "Défini par l'acheteur"
+  },
+  "DS HAIR · B2B samples · OEM & private label": {
+    "es": "DS HAIR · Muestras B2B · OEM y marca blanca",
+    "de": "DS HAIR · B2B-Muster · OEM & Private Label",
+    "fr": "DS HAIR · Échantillons B2B · OEM et marque blanche"
+  },
+  "Trade Pricing & Samples": {
+    "es": "Precios mayoristas y muestras",
+    "de": "Großhandelspreise & Muster",
+    "fr": "Tarifs professionnels et échantillons"
+  },
+  "Wholesale pricing and sample support for registered trade partners": {
+    "es": "Precios mayoristas y soporte de muestras para socios comerciales registrados",
+    "de": "Großhandelspreise und Musterbetreuung für registrierte Handelspartner",
+    "fr": "Tarifs de gros et accompagnement échantillons pour partenaires professionnels enregistrés"
+  },
+  "Apply for Trade Account": {
+    "es": "Solicitar cuenta profesional",
+    "de": "Handelskonto beantragen",
+    "fr": "Demander un compte professionnel"
+  },
+  "Enquire via WhatsApp": {
+    "es": "Consultar por WhatsApp",
+    "de": "Über WhatsApp anfragen",
+    "fr": "Nous écrire sur WhatsApp"
+  },
+  "MOQ & Samples": {
+    "es": "Pedido mínimo y muestras",
+    "de": "Mindestmenge & Muster",
+    "fr": "MOQ et échantillons"
+  },
+  "Sample approval before production": {
+    "es": "Aprobación de la muestra antes de producir",
+    "de": "Musterfreigabe vor der Produktion",
+    "fr": "Validation de l'échantillon avant production"
+  },
+  "Reorder Support": {
+    "es": "Soporte para reposiciones",
+    "de": "Betreuung bei Nachbestellungen",
+    "fr": "Accompagnement des réassorts"
+  },
+  "Physical references available": {
+    "es": "Referencias físicas disponibles",
+    "de": "Physische Referenzen verfügbar",
+    "fr": "Références physiques disponibles"
+  },
+  "TRADE TERMS AT A GLANCE": {
+    "es": "CONDICIONES COMERCIALES DE UN VISTAZO",
+    "de": "HANDELSBEDINGUNGEN AUF EINEN BLICK",
+    "fr": "CONDITIONS COMMERCIALES EN BREF"
+  },
+  "Trade Account FAQ": {
+    "es": "Preguntas frecuentes sobre la cuenta profesional",
+    "de": "FAQ zum Handelskonto",
+    "fr": "FAQ du compte professionnel"
+  },
+  "Certification — material and compliance documents provided on request": {
+    "es": "Certificación: documentos de materiales y cumplimiento disponibles a petición",
+    "de": "Zertifizierung — Material- und Konformitätsdokumente auf Anfrage",
+    "fr": "Certification — documents matières et conformité fournis sur demande"
+  },
+  "Shipping — DHL/UPS express samples; air or sea for bulk": {
+    "es": "Envío: muestras por DHL/UPS exprés; aéreo o marítimo para pedidos grandes",
+    "de": "Versand — Muster per DHL/UPS Express; Luft- oder Seefracht für Großmengen",
+    "fr": "Expédition — échantillons par DHL/UPS express ; aérien ou maritime pour les gros volumes"
+  },
+  "B2B wholesale / OEM enquiry": {
+    "es": "Consulta mayorista B2B / OEM",
+    "de": "B2B-Großhandels- / OEM-Anfrage",
+    "fr": "Demande de gros B2B / OEM"
+  },
+  "B2B wholesale / OEM": {
+    "es": "Mayorista B2B / OEM",
+    "de": "B2B-Großhandel / OEM",
+    "fr": "Gros B2B / OEM"
+  },
+  "The photographed reference shows the display length. Confirm the production measurement method and tolerance on the approved sample.": {
+    "es": "La referencia fotografiada muestra la longitud de presentación. Confirme el método de medición y la tolerancia de producción en la muestra aprobada.",
+    "de": "Die fotografierte Referenz zeigt die Präsentationslänge. Messmethode und Toleranz der Produktion am freigegebenen Muster bestätigen.",
+    "fr": "La référence photographiée indique la longueur de présentation. Confirmez la méthode de mesure et la tolérance de production sur l'échantillon validé."
+  },
+  "Style, texture and parting are confirmed against the approved sample.": {
+    "es": "El estilo, la textura y la partición se confirman con la muestra aprobada.",
+    "de": "Stil, Textur und Scheitel werden am freigegebenen Muster bestätigt.",
+    "fr": "Le style, la texture et la raie sont confirmés sur l'échantillon validé."
+  },
+  "Confirm cap base, adjusters and comfort band on the sample.": {
+    "es": "Confirme la base de la capelina, los ajustadores y la banda de confort en la muestra.",
+    "de": "Cap-Basis, Versteller und Komfortband am Muster prüfen.",
+    "fr": "Vérifiez la base, les réglages et la bande de confort sur l'échantillon."
+  },
+  "Review hair density, parting and root treatment for the intended market.": {
+    "es": "Revise la densidad, la partición y el tratamiento de raíz para el mercado previsto.",
+    "de": "Haardichte, Scheitel und Ansatzbehandlung für den Zielmarkt prüfen.",
+    "fr": "Vérifiez la densité, la raie et le traitement des racines pour le marché visé."
+  },
+  "Bulk and mixed-style assortment planning for wholesale programmes.": {
+    "es": "Planificación de surtido a granel y de estilos mixtos para programas mayoristas.",
+    "de": "Sortimentsplanung für Großmengen und gemischte Stile in Großhandelsprogrammen.",
+    "fr": "Planification d'assortiment en volume et multi-styles pour les programmes de gros."
+  },
+  "Are these available for private label?": {
+    "es": "¿Están disponibles para marca blanca?",
+    "de": "Sind diese für Private Label erhältlich?",
+    "fr": "Sont-ils disponibles en marque blanche ?"
+  },
+  "How do we start a wholesale enquiry?": {
+    "es": "¿Cómo iniciamos una consulta mayorista?",
+    "de": "Wie starten wir eine Großhandelsanfrage?",
+    "fr": "Comment démarrer une demande de gros ?"
+  },
+  "Can buyers request custom colours and packaging?": {
+    "es": "¿Pueden los compradores solicitar colores y embalajes personalizados?",
+    "de": "Können Käufer individuelle Farben und Verpackungen anfragen?",
+    "fr": "Les acheteurs peuvent-ils demander des couleurs et emballages personnalisés ?"
+  },
+  "Use the online DS HAIR Colour Chart 2 to shortlist shades, then approve a physical colour ring or confirmed production shade.": {
+    "es": "Utilice la carta de color DS HAIR Colour Chart 2 en línea para preseleccionar tonos y apruebe después un anillo de color físico o un tono de producción confirmado.",
+    "de": "Mit der Online-Farbkarte DS HAIR Colour Chart 2 die Töne vorauswählen und anschließend einen physischen Farbring oder einen bestätigten Produktionston freigeben.",
+    "fr": "Utilisez le nuancier en ligne DS HAIR Colour Chart 2 pour présélectionner les teintes, puis validez un anneau de couleur physique ou une teinte de production confirmée."
+  },
+  "Assess fibre direction, end density, shedding and movement on a physical sample.": {
+    "es": "Evalúe la dirección de la fibra, la densidad de las puntas, el desprendimiento y el movimiento en una muestra física.",
+    "de": "Faserrichtung, Spitzendichte, Haarausfall und Fallverhalten an einem physischen Muster beurteilen.",
+    "fr": "Évaluez le sens de la fibre, la densité des pointes, la chute et le mouvement sur un échantillon physique."
+  },
+  "Yes. Share your target market, preferred colour, length and any cap/base requirements. Sample availability, cost and lead time are then confirmed.": {
+    "es": "Sí. Indique su mercado objetivo, color y longitud preferidos, y cualquier requisito de capelina o base. Después confirmamos disponibilidad de muestras, coste y plazo.",
+    "de": "Ja. Nennen Sie Zielmarkt, Wunschfarbe, Länge sowie Anforderungen an Cap oder Basis. Danach bestätigen wir Musterverfügbarkeit, Kosten und Lieferzeit.",
+    "fr": "Oui. Indiquez votre marché cible, la couleur et la longueur souhaitées, ainsi que vos exigences de bonnet ou de base. Nous confirmons ensuite la disponibilité des échantillons, le coût et le délai."
+  },
+  "Sample focus": {
+    "es": "Enfoque de la muestra",
+    "de": "Musterfokus",
+    "fr": "Point clé de l'échantillon"
+  },
+  "Buyer-supplied artwork": {
+    "es": "Arte aportado por el comprador",
+    "de": "Vom Käufer gelieferte Druckdaten",
+    "fr": "Fichiers fournis par l'acheteur"
+  },
+  "Approved sample and QC points retained": {
+    "es": "Muestra aprobada y puntos de control de calidad conservados",
+    "de": "Freigegebenes Muster und QC-Punkte archiviert",
+    "fr": "Échantillon validé et points de contrôle qualité conservés"
+  },
+  "Key buyer check": {
+    "es": "Punto clave para el comprador",
+    "de": "Wichtiger Prüfpunkt für Käufer",
+    "fr": "Point de contrôle acheteur"
+  },
+  "Key buyer risk": {
+    "es": "Riesgo clave para el comprador",
+    "de": "Wesentliches Risiko für Käufer",
+    "fr": "Risque principal pour l'acheteur"
+  },
+  "Specification source": {
+    "es": "Origen de la especificación",
+    "de": "Quelle der Spezifikation",
+    "fr": "Source de la spécification"
+  },
+  "Sample record": {
+    "es": "Registro de muestras",
+    "de": "Musterprotokoll",
+    "fr": "Fiche d'échantillon"
+  },
+  "What a buyer must approve": {
+    "es": "Lo que el comprador debe aprobar",
+    "de": "Was der Käufer freigeben muss",
+    "fr": "Ce que l'acheteur doit valider"
+  },
+  "Multiple fashion shades (see gallery)": {
+    "es": "Varios tonos de moda (ver galería)",
+    "de": "Mehrere Modetöne (siehe Galerie)",
+    "fr": "Plusieurs teintes mode (voir la galerie)"
+  },
+  "100% Remy human hair · virgin available": {
+    "es": "Cabello humano 100% Remy · virgin disponible",
+    "de": "100 % Remy-Echthaar · Virgin verfügbar",
+    "fr": "Cheveux humains 100 % Remy · virgin disponible"
+  },
+  "Heat-friendly synthetic reference; sample test required": {
+    "es": "Referencia sintética termoestable; requiere prueba en muestra",
+    "de": "Hitzebeständige Synthetik-Referenz; Mustertest erforderlich",
+    "fr": "Référence synthétique résistante à la chaleur ; test sur échantillon requis"
+  },
+  "Match supplied sample": {
+    "es": "Igualar la muestra facilitada",
+    "de": "Geliefertem Muster entsprechen",
+    "fr": "Correspondre à l'échantillon fourni"
+  },
+  "Private-label packaging,Develop labels, backing cards, storage supports, care instructions, barcodes and retail-ready presentation.": {
+    "es": "Embalaje de marca blanca. Desarrollo de etiquetas, tarjetas de soporte, soportes de almacenamiento, instrucciones de cuidado, códigos de barras y presentación lista para venta.",
+    "de": "Private-Label-Verpackung. Entwicklung von Etiketten, Trägerkarten, Aufbewahrungshilfen, Pflegehinweisen, Barcodes und verkaufsfertiger Präsentation.",
+    "fr": "Emballage en marque blanche. Développement d'étiquettes, cartes de support, supports de rangement, instructions d'entretien, codes-barres et présentation prête à la vente."
+  },
+  "Fastest to launch, lowest entry cost, strongest for volume reorders": {
+    "es": "El más rápido de lanzar, menor coste de entrada y el más sólido para reposiciones de volumen",
+    "de": "Schnellster Marktstart, geringste Einstiegskosten, stärkster für Volumen-Nachbestellungen",
+    "fr": "Le plus rapide à lancer, le coût d'entrée le plus bas, le plus solide pour les réassorts en volume"
+  },
+  "Global buyer support": {
+    "es": "Soporte global al comprador",
+    "de": "Weltweite Käuferbetreuung",
+    "fr": "Accompagnement client mondial"
+  },
+  "CONTACT": {
+    "es": "CONTACTO",
+    "de": "KONTAKT",
+    "fr": "CONTACT"
+  }
+}
