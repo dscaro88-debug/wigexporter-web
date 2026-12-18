@@ -1,0 +1,100 @@
+{
+  "_meta": {
+    "purpose": "Page-level strings that the generators emit in English even inside locale builds: the three standalone product pages whose titles/meta bypassed the content JSON, plus recurring spec and CTA fragments.",
+    "updated": "2026-11-12"
+  },
+
+  "Wholesale 12A Straight Human Hair Lace Wig | DS HAIR": {
+    "es": "Peluca lace de cabello humano 12A liso al por mayor | DS HAIR",
+    "de": "12A Echthaar-Lace-Perücke glatt im Großhandel | DS HAIR",
+    "fr": "Perruque lace en cheveux humains 12A lisse en gros | DS HAIR"
+  },
+  "Source the 12A straight human hair lace wig for salon, distributor and private-label programmes. Reference images and video show the DS HAIR straight lace-front style in natural black; written specifications, MOQ, price and lead time are confirmed on request.": {
+    "es": "Consiga la peluca lace de cabello humano 12A liso para salones, distribuidores y programas de marca blanca. Las imágenes y el vídeo de referencia muestran el estilo lace-front liso de DS HAIR en negro natural; las especificaciones escritas, el pedido mínimo, el precio y el plazo se confirman a petición.",
+    "de": "Beziehen Sie die 12A Echthaar-Lace-Perücke glatt für Salons, Distributoren und Private-Label-Programme. Referenzbilder und -video zeigen den glatten Lace-Front-Stil von DS HAIR in Naturalschwarz; schriftliche Spezifikationen, Mindestmenge, Preis und Lieferzeit werden auf Anfrage bestätigt.",
+    "fr": "Approvisionnez la perruque lace en cheveux humains 12A lisse pour salons, distributeurs et programmes de marque blanche. Les images et la vidéo de référence montrent le style lace-front lisse DS HAIR en noir naturel ; les spécifications écrites, le MOQ, le prix et le délai sont confirmés sur demande."
+  },
+
+  "Wholesale DDBoneStraight Human Hair Wig | DS HAIR": {
+    "es": "Peluca de cabello humano DDBoneStraight al por mayor | DS HAIR",
+    "de": "DDBoneStraight Echthaar-Perücke im Großhandel | DS HAIR",
+    "fr": "Perruque en cheveux humains DDBoneStraight en gros | DS HAIR"
+  },
+  "Source the DDBoneStraight human hair wig for salon, distributor and private-label programmes. Reference video and images show the DS HAIR bone-straight 5x5 lace closure style; written specifications, MOQ, price and lead time are confirmed on request.": {
+    "es": "Consiga la peluca de cabello humano DDBoneStraight para salones, distribuidores y programas de marca blanca. El vídeo y las imágenes de referencia muestran el estilo bone-straight con cierre lace 5x5 de DS HAIR; las especificaciones escritas, el pedido mínimo, el precio y el plazo se confirman a petición.",
+    "de": "Beziehen Sie die DDBoneStraight Echthaar-Perücke für Salons, Distributoren und Private-Label-Programme. Referenzvideo und -bilder zeigen den Bone-Straight-Stil mit 5x5 Lace-Closure von DS HAIR; schriftliche Spezifikationen, Mindestmenge, Preis und Lieferzeit werden auf Anfrage bestätigt.",
+    "fr": "Approvisionnez la perruque en cheveux humains DDBoneStraight pour salons, distributeurs et programmes de marque blanche. La vidéo et les images de référence montrent le style bone-straight avec closure lace 5x5 de DS HAIR ; les spécifications écrites, le MOQ, le prix et le délai sont confirmés sur demande."
+  },
+
+  "Wholesale 25-Inch Straight Synthetic Ponytail | DS HAIR": {
+    "es": "Coleta sintética lisa de 25 pulgadas al por mayor | DS HAIR",
+    "de": "25-Zoll Synthetik-Zopf glatt im Großhandel | DS HAIR",
+    "fr": "Queue-de-cheval synthétique lisse 25 pouces en gros | DS HAIR"
+  },
+  "Source a wholesale 25-inch straight synthetic wrap-around ponytail with an exterior-only image set, confirmed MOQ, price range and lead time.": {
+    "es": "Consiga una coleta sintética lisa de 25 pulgadas con sistema envolvente, con un conjunto de imágenes solo del exterior, pedido mínimo confirmado, rango de precio y plazo.",
+    "de": "Beziehen Sie einen 25-Zoll Synthetik-Zopf glatt zum Wickeln im Großhandel, mit einem Bildset nur von außen, bestätigter Mindestmenge, Preisrahmen und Lieferzeit.",
+    "fr": "Approvisionnez une queue-de-cheval synthétique lisse 25 pouces à enrouler, avec un jeu d'images extérieur uniquement, MOQ confirmé, fourchette de prix et délai."
+  },
+
+  "Review lace type, cap size, stretch, parting area and knotting method against the intended wearer.": {
+    "es": "Revise el tipo de lace, el tamaño de la capelina, el elasticidad, la zona de partición y el método de anudado según la persona que la llevará.",
+    "de": "Lace-Art, Cap-Größe, Dehnbarkeit, Scheitelbereich und Knotmethode passend zur Trägerin prüfen.",
+    "fr": "Vérifiez le type de lace, la taille du bonnet, l'élasticité, la zone de raie et la méthode de nouage selon la personne qui la portera."
+  },
+  "MOQ, sample cost, unit price, production lead time and packaging dimensions": {
+    "es": "Pedido mínimo, coste de muestra, precio unitario, plazo de producción y dimensiones del embalaje",
+    "de": "Mindestmenge, Musterkosten, Stückpreis, Produktionszeit und Verpackungsmaße",
+    "fr": "MOQ, coût d'échantillon, prix unitaire, délai de production et dimensions d'emballage"
+  },
+  "Can I request private-label packaging?": {
+    "es": "¿Puedo solicitar embalaje de marca blanca?",
+    "de": "Kann ich Private-Label-Verpackung anfragen?",
+    "fr": "Puis-je demander un emballage en marque blanche ?"
+  },
+  "Source image only": {
+    "es": "Solo imagen de origen",
+    "de": "Nur Quellbild",
+    "fr": "Image source uniquement"
+  },
+  "25 in source reference": {
+    "es": "Referencia de origen: 25 pulgadas",
+    "de": "Quellreferenz: 25 Zoll",
+    "fr": "Référence source : 25 pouces"
+  },
+  "Review density and hair direction in real conditions": {
+    "es": "Revise la densidad y la dirección del cabello en condiciones reales",
+    "de": "Dichte und Haarrichtung unter realen Bedingungen prüfen",
+    "fr": "Vérifiez la densité et le sens du cheveu en conditions réelles"
+  },
+  "UK salon group → private-label line": {
+    "es": "Grupo de salones del Reino Unido → línea de marca blanca",
+    "de": "UK-Salongruppe → Private-Label-Linie",
+    "fr": "Groupe de salons britannique → gamme en marque blanche"
+  },
+  "EU distributor → retail pack programme": {
+    "es": "Distribuidor de la UE → programa de packs para retail",
+    "de": "EU-Distributor → Retail-Pack-Programm",
+    "fr": "Distributeur UE → programme de packs retail"
+  },
+  "Buyer-approved synthetic-topper construction and attachment": {
+    "es": "Construcción y sujeción del topper sintético aprobadas por el comprador",
+    "de": "Vom Käufer freigegebene Konstruktion und Befestigung des Synthetik-Toppers",
+    "fr": "Construction et fixation du topper synthétique validées par l'acheteur"
+  },
+  "Private-label card, care guide, barcode and retail packaging": {
+    "es": "Tarjeta de marca blanca, guía de cuidados, código de barras y embalaje retail",
+    "de": "Private-Label-Karte, Pflegeanleitung, Barcode und Retail-Verpackung",
+    "fr": "Carte marque blanche, guide d'entretien, code-barres et emballage retail"
+  },
+  "REQUEST PDF ↓": {
+    "es": "SOLICITAR PDF ↓",
+    "de": "PDF ANFORDERN ↓",
+    "fr": "DEMANDER LE PDF ↓"
+  },
+  "REQUEST A PHYSICAL COLOUR KIT →": {
+    "es": "SOLICITAR UN KIT DE COLOR FÍSICO →",
+    "de": "PHYSISCHES FARBKIT ANFORDERN →",
+    "fr": "DEMANDER UN KIT COULEUR PHYSIQUE →"
+  }
+}
