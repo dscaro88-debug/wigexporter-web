@@ -197,7 +197,7 @@ const UI = {
   }
 };
 const _ = (key) => UI[lang] ? (UI[lang][key] || UI.en[key]) : UI.en[key];
-const VERSION = '20260925-1';
+const VERSION = '20261218-1';
 const chartFor = (id) => colourCharts.id === id ? colourCharts : null;
 
 function optionStatus(status) {
@@ -431,34 +431,11 @@ for (const product of products) {
     product.conversion?.tradeCard?.whatsappNumber || '8613516946001',
     product.conversion?.tradeCard?.whatsappMessage || `Hi DS HAIR, I'm interested in wholesale ${product.title}. Please send trade pricing and sample information.`
   );
-  const productSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: product.title,
-    ...(product.code ? { sku: product.code } : {}),
-    brand: { '@type': 'Brand', '@id': 'https://wigexporter.com/#brand', name: product.brand },
-    manufacturer: { '@type': 'Organization', '@id': 'https://wigexporter.com/#organization', name: 'DS HAIR', url: 'https://wigexporter.com/' },
-    category: product.category,
-    description: product.description,
-    ...(product.images.length ? { image: product.images.map((image) => `https://wigexporter.com/${image.src}`) } : {}),
-    additionalProperty: product.confirmedFacts.map(([name, value]) => ({
-      '@type': 'PropertyValue',
-      name,
-      value
-    })),
-    // B2B wholesale: price is quoted against the buyer's specification, so no
-    // public price is published. The Offer states the commercial basis
-    // (business buyer, new goods, in stock/to order) without inventing a figure.
-    offers: {
-      '@type': 'Offer',
-      url: `https://wigexporter.com/${product.slug}.html`,
-      availability: 'https://schema.org/InStock',
-      itemCondition: 'https://schema.org/NewCondition',
-      businessFunction: 'http://purl.org/goodrelations/v1#Sell',
-      eligibleCustomerType: 'http://purl.org/goodrelations/v1#Business',
-      seller: { '@type': 'Organization', '@id': 'https://wigexporter.com/#organization', name: 'DS HAIR' }
-    }
-  };
+  // No Product JSON-LD: these are B2B enquiry pages with no public price.
+  // Google treats an Offer without price/priceCurrency as a critical Product
+  // snippet issue; removing offers alone just swaps in "specify offers,
+  // review or aggregateRating". Inventing a price or rating is not allowed.
+  // WebPage + FAQPage + BreadcrumbList carry the structured data instead.
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -563,7 +540,6 @@ for (const product of products) {
   </main>
   <footer class="site-footer"></footer>
   <script type="application/ld+json">${json(webPageSchema)}</script>
-  <script type="application/ld+json">${json(productSchema)}</script>
   <script type="application/ld+json">${json(faqSchema)}</script>
   <script type="application/ld+json">${json({
     '@context': 'https://schema.org',
