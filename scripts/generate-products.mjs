@@ -431,11 +431,27 @@ for (const product of products) {
     product.conversion?.tradeCard?.whatsappNumber || '8613516946001',
     product.conversion?.tradeCard?.whatsappMessage || `Hi DS HAIR, I'm interested in wholesale ${product.title}. Please send trade pricing and sample information.`
   );
-  // No Product JSON-LD: these are B2B enquiry pages with no public price.
-  // Google treats an Offer without price/priceCurrency as a critical Product
-  // snippet issue; removing offers alone just swaps in "specify offers,
-  // review or aggregateRating". Inventing a price or rating is not allowed.
-  // WebPage + FAQPage + BreadcrumbList carry the structured data instead.
+  // Product entity WITHOUT offers: these are B2B enquiry pages with no public
+  // price. A Product node improves entity/AI understanding; an Offer without
+  // price/priceCurrency triggers a critical GSC Product-snippet error, so the
+  // offer is deliberately omitted rather than invented.
+  const productSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: product.title,
+    ...(product.code ? { sku: product.code } : {}),
+    brand: { '@type': 'Brand', '@id': 'https://wigexporter.com/#brand', name: product.brand },
+    manufacturer: { '@type': 'Organization', '@id': 'https://wigexporter.com/#organization', name: 'DS HAIR', url: 'https://wigexporter.com/' },
+    category: product.category,
+    description: product.description,
+    url,
+    ...(product.images.length ? { image: product.images.map((image) => `https://wigexporter.com/${image.src}`) } : {}),
+    additionalProperty: product.confirmedFacts.map(([name, value]) => ({
+      '@type': 'PropertyValue',
+      name,
+      value
+    }))
+  };
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -540,6 +556,7 @@ for (const product of products) {
   </main>
   <footer class="site-footer"></footer>
   <script type="application/ld+json">${json(webPageSchema)}</script>
+  <script type="application/ld+json">${json(productSchema)}</script>
   <script type="application/ld+json">${json(faqSchema)}</script>
   <script type="application/ld+json">${json({
     '@context': 'https://schema.org',
