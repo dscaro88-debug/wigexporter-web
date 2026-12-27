@@ -1,37 +1,65 @@
 # DS HAIR (WigExporter) — wigexporter.com
 
-> B2B hair supply with OEM & private-label support for global buyers. Three product families: Human Hair, Synthetic Hair, Salon Supplies. 19 years manufacturing since 2007, serving 40+ countries and 50+ brands.
+> B2B hair supply with OEM & private-label support for global buyers. Three product families: Human Hair, Synthetic Hair, Salon Supplies. 19 years in the hair trade since 2007.
 
-## Who it is for
-Global hair brands, distributors, salons, and resellers needing wholesale extensions, wigs, toppers, and salon supplies with custom colour and private-label development.
+## Company facts
+- Brand: DS HAIR (site: wigexporter.com; wordmark: DS HAIR · WigExporter · Global B2B)
+- Operating company: HuBei DeShang Industry & Trade Co., Ltd. (established 2012)
+- In the hair-products trade since 2007 (19 years) — do not date the business earlier
+- Markets: 40+ countries; 50+ hair brands across the UK and Europe
+- Model: B2B wholesale, OEM, private label and custom colour development — inquiry-led, not a consumer checkout store
+- Samples: paid at sample price plus shipping (buyer's cost); MOQ and price confirmed in writing per product and specification
+- Site languages: English, Spanish, German, French
 
 ## Key sections
-- [Human Hair Extensions](https://wigexporter.com/human-hair-extensions.html): Clip-in, tape-in, K-tip, weft types
-- [Human Hair Wigs & Toppers](https://wigexporter.com/human-hair-wigs-toppers.html): Lace wigs, toppers, ponytails
-- [Synthetic Wigs & Hairpieces](https://wigexporter.com/synthetic-wigs-hairpieces.html): Wigs, hairpieces, fringes, clip-in toppers
-- [Salon Supplies](https://wigexporter.com/salon-supplies.html): Five kits, eight single products
+- [Human Hair Extensions](https://wigexporter.com/human-hair-extensions.html): clip-in, tape-in, K-tip (keratin), nano ring, machine weft, genius weft
+- [Human Hair Wigs & Toppers](https://wigexporter.com/human-hair-wigs-toppers.html): lace wigs, toppers, ponytails
+- [Synthetic Wigs & Hairpieces](https://wigexporter.com/synthetic-wigs-hairpieces.html): wigs, hairpieces, fringes, clip-in toppers
+- [Salon Supplies](https://wigexporter.com/salon-supplies.html): kits and professional tools
+- [Trade account](https://wigexporter.com/trade-account.html) · [Samples](https://wigexporter.com/sample.html) · [Customisation & private label](https://wigexporter.com/customization.html) · [Colour chart & packaging](https://wigexporter.com/hair-colour-chart-custom-packaging.html)
 
-## Products / offerings (machine-readable feed)
-- Full structured product data: https://wigexporter.com/products.json
+## Buyer guides (25, question-led)
+Each guide opens with a short answer written to be quoted directly, followed by detail and FAQs. Full text: https://wigexporter.com/llms-full.txt
+- [Keratin Tip Hair Extensions Wholesale: K-Tip, I-Tip, U-Tip and V-Tip](https://wigexporter.com/keratin-tip-hair-extensions-wholesale.html)
+- [Nano Ring Hair Extensions Wholesale: Spec, Supplier and Sampling](https://wigexporter.com/nano-ring-hair-extensions-wholesale.html)
+- [Tape-In Hair Extensions Wholesale: Spec, MOQ and Reorder Guide](https://wigexporter.com/tape-in-hair-extensions-wholesale.html)
+- [Clip-In Hair Extensions Wholesale: Sets, Weights and MOQ](https://wigexporter.com/clip-in-hair-extensions-wholesale.html)
+- [Weft Hair Extensions Wholesale: Machine, Hand-Tied and Genius Weft](https://wigexporter.com/weft-hair-extensions-wholesale.html)
+- [613 Blonde Hair Extensions Wholesale: Colour, Care and Reorder](https://wigexporter.com/613-blonde-hair-extensions-wholesale.html)
+- [Hair Extensions Manufacturer in China: How to Vet a Factory](https://wigexporter.com/hair-extensions-manufacturer-china.html)
+- [Hair Extensions Wholesale Suppliers: Factory vs Distributor vs Stockist](https://wigexporter.com/hair-extensions-wholesale-suppliers.html)
+- [Private Label Hair Extensions Manufacturer: From Brief to Launch](https://wigexporter.com/private-label-hair-extensions-manufacturer.html)
+- [Wholesale Hair Extension Samples: What to Request and How to Judge Them](https://wigexporter.com/hair-extensions-sample-order.html)
+- [Wholesale Hair Extensions MOQ: What Actually Sets the Minimum](https://wigexporter.com/wholesale-hair-extensions-moq.html)
+- [OEM Hair Topper Manufacturer: How to Brief a Factory](https://wigexporter.com/oem-hair-topper-manufacturer.html)
+- [Private Label Wig Supplier for the UK: What Salons and Brands Should Check](https://wigexporter.com/private-label-wig-supplier-uk.html)
+- [Hair Extensions Supplier Certifications: What UK/EU Buyers Should Ask For](https://wigexporter.com/hair-extensions-supplier-certifications.html)
+- [How to Choose a Wig Manufacturer for Your Brand](https://wigexporter.com/how-to-choose-wig-manufacturer.html)
+- [Human Hair vs Synthetic Extensions: A B2B Buying Guide](https://wigexporter.com/human-hair-vs-synthetic-extensions.html)
+- [Wig Sampling Process: How to Approve a Reference Before Bulk](https://wigexporter.com/wig-sampling-process.html)
+- [Private Label Hair Packaging Requirements (UK/EU)](https://wigexporter.com/private-label-packaging-requirements.html)
+- [Hair Extensions Lead Time: Sampling vs Production](https://wigexporter.com/hair-extensions-lead-time.html)
+- [Starting a Hair Brand: A B2B Checklist](https://wigexporter.com/starting-a-hair-brand-checklist.html)
+- [What "Remy Human Hair" Means When Sourcing B2B](https://wigexporter.com/remy-human-hair-supplier.html)
+- [Hair Topper vs Wig: Which to Stock for Your Market](https://wigexporter.com/hair-topper-vs-wig.html)
+- [Wholesale Wig Shipping to the UK & EU: Timelines and Terms](https://wigexporter.com/wholesale-wig-shipping-uk-eu.html)
+- [Custom Hair Colour Matching for Private Label](https://wigexporter.com/custom-hair-colour-matching.html)
+- [Hair Extensions Quality Checklist Before You Reorder](https://wigexporter.com/hair-extensions-quality-checklist.html)
 
-## How to order / inquire
-Sample-first sourcing: request samples (paid, plus buyer's shipping), review colour/construction, confirm private-label packaging, then bulk production. MOQ set per product. WhatsApp +86 135 1694 6001.
+## Order process
+1. Send a brief (product, construction, length, weight, colour direction, target market, quantity).
+2. Receive a written specification / quotation.
+3. Order paid samples; approve the sample as the written reference.
+4. Production against the approved reference; terms confirmed in writing.
 
 ## Contact
-- whatsapp: https://wa.me/8613516946001
-- sample: https://wigexporter.com/sample.html
-- email: caro@dshairbeauty.co.uk
+- WhatsApp: https://wa.me/8613516946001
+- Email: caro@wigexporter.com
+- Contact form: https://wigexporter.com/contact.html
 
-## Shipping & lead time
-Express sample shipments to UK & EU usually 3-5 working days. Bulk via negotiated freight.
+## Machine-readable
+- Product feed: https://wigexporter.com/products.json
+- Sitemap: https://wigexporter.com/sitemap.xml
+- Full text corpus: https://wigexporter.com/llms-full.txt
 
-## Compliance & certifications
-OEM/private-label development; colour development and sampling QC before bulk. Commercial terms confirmed in writing per specification.
-
-## Languages
-en, de, es, fr
-
-## Legal entity
-DS HAIR (backed by DS Hair Beauty UK supply chain), China
-
-*Generated 2026-10-29 for agent-commerce readiness (Direction 16).*
+*Last updated 2026-12-28.*
